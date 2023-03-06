@@ -18,7 +18,7 @@ These particles can interact with each other in different ways. There are 4 fund
 
 ## Bosons are carrying that fermions and create an interaction!
 
-In the CERN, people are trying to find new particles, for that they built LHC and accelerate the particles and collide them. Collide item consist of composite particles which means it has subparticles. For example proton. Proton is a composite particle because it has quarks and leptons in its nucleus. When we accelerate 2 tuple proton and collide them we can observe a lot of sub particles. If we can increase the LHC's energy it is going to be crazy because that also means we can find another elementary particles which we have not know yet. It only depends on the energy!
+In the CERN, people are trying to find new particles, for that they built LHC and accelerate the particles and collide them. Collide item consist of composite particles which means it has subparticles. For example proton. Proton is a composite particle because it has quarks and leptons in its nucleus. When we accelerate 2 tuples protons and collide them we can observe a lot of subparticles. If we can increase the LHC's energy it is going to be crazy because that also means we can find another elementary particles which we have not know yet. It only depends on the energy!
 
 Like said before, we studied Z particle decay to electron and positron. We generated events simulation on Comphep and made hadronization with Delphes. Finally wrote a code to analyze it. You can find the code "**Analysis.C**"
 
