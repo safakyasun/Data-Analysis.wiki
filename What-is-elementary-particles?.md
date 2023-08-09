@@ -1,6 +1,6 @@
 ### Elementary Particles
 
-In the Standard Model we know that there are elementary particles which occur the our universe, matter and us. The main question is what exactly these particles are. According to Standard Model there are 2 types of particles which are leptons and bosons. Leptons split 2 groups ; quarks and fermions. These particles are called matter particles and they have half-integer spins. On the other hand there are particles which have half number spins they called bosons. Bosons also known as gauge particles.
+In the Standard Model we know that there are elementary particles which occur the our universe, matter and us. The main question is what exactly these particles are. According to Standard Model there are 2 types of particles which are leptons and bosons. Leptons split 2 groups ; quarks and fermions. These particles are called matter particles and they have half-integer spins. On the other hand there are particles which have integer number spins they called bosons. Bosons also known as gauge particles.
 
 ## In the below you can see a summary for the SM particles:
 
